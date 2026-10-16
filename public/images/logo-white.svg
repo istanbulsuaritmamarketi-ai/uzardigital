@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none">
+    <defs>
+        <linearGradient id="ud-grad-top-w" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#A5B4FC"/>
+            <stop offset="100%" stop-color="#818CF8"/>
+        </linearGradient>
+        <linearGradient id="ud-grad-left-w" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#6366F1"/>
+            <stop offset="100%" stop-color="#4338CA"/>
+        </linearGradient>
+        <linearGradient id="ud-grad-right-w" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#22D3EE"/>
+            <stop offset="100%" stop-color="#6366F1"/>
+        </linearGradient>
+        <linearGradient id="ud-grad-core-w" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#38BDF8"/>
+            <stop offset="100%" stop-color="#818CF8"/>
+        </linearGradient>
+        <filter id="ud-glow-w" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="6" result="blur" />
+            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        </filter>
+    </defs>
+
+    <!-- Isometric Tech Monogram (U Emblem) -->
+    <g transform="translate(4, 4)">
+        <!-- Ambient Neon Glow -->
+        <circle cx="28" cy="28" r="22" fill="#6366F1" opacity="0.35" filter="url(#ud-glow-w)" />
+
+        <!-- 3D Polyhedron Prisms forming U Geometry -->
+        <!-- Left Wing Top -->
+        <polygon points="12,18 28,9 28,19 12,28" fill="url(#ud-grad-top-w)" />
+        <!-- Left Wing Side -->
+        <polygon points="12,28 28,19 28,45 12,38" fill="url(#ud-grad-left-w)" />
+        
+        <!-- Right Wing Top -->
+        <polygon points="44,18 28,9 28,19 44,28" fill="url(#ud-grad-top-w)" />
+        <!-- Right Wing Side -->
+        <polygon points="44,28 28,19 28,45 44,38" fill="url(#ud-grad-right-w)" />
+
+        <!-- Base Node Pivot -->
+        <polygon points="28,32 38,26 28,48 18,26" fill="url(#ud-grad-core-w)" opacity="0.95" />
+
+        <!-- Center Glowing Diamond Vertex -->
+        <polygon points="28,21 33,24 28,27 23,24" fill="#FFFFFF" />
+    </g>
+
+    <!-- Brand Typography (White & Cyan/Indigo for dark bg) -->
+    <g transform="translate(68, 14)">
+        <!-- "UZAR" in Pure Crisp White -->
+        <text x="0" y="24" font-family="'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="25" font-weight="900" fill="#FFFFFF" letter-spacing="1.5">UZAR</text>
+        <!-- "DIGITAL" in Glowing Cyan/Indigo -->
+        <text x="75" y="24" font-family="'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="25" font-weight="800" fill="#818CF8" letter-spacing="1">DIGITAL</text>
+        
+        <!-- Subtitle Badge Strip -->
+        <text x="1" y="38" font-family="'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="700" fill="#94A3B8" letter-spacing="2.8">GAME &amp; SOFTWARE STUDIO</text>
+        <circle cx="168" cy="35" r="2.5" fill="#34D399" />
+    </g>
+</svg>
