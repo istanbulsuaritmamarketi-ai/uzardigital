@@ -1,10 +1,10 @@
 {
-    "name": "Yiğit Core — Master Kokpit",
-    "short_name": "Yiğit Core",
-    "description": "Yiğit Ajans Master Engine, Proje Fabrikası ve Ekosistem Komuta Merkezi",
-    "start_url": "/dashboard",
+    "name": "Uzar Digital — Mobil Oyun, Uygulama & Yazılım Stüdyosu",
+    "short_name": "Uzar Digital",
+    "description": "Mobil oyun geliştirme (Unity C#), iOS & Android mobil uygulama, kurumsal SaaS yazılım ve Meta & Google Ads performans stüdyosu.",
+    "start_url": "/",
     "display": "standalone",
-    "background_color": "#0f172a",
+    "background_color": "#020617",
     "theme_color": "#4f46e5",
     "orientation": "any",
     "icons": [

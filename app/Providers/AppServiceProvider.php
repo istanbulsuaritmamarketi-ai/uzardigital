@@ -29,35 +29,37 @@ class AppServiceProvider extends ServiceProvider
             return '/'.ltrim($path, '/');
         });
 
+        $siteMode = config('app.site_mode', 'service');
+
         // Share settings globally to all views
         if (Schema::hasTable('settings')) {
             $settings = Setting::all()->pluck('value', 'key')->toArray();
 
             // Eğer telefon veya whatsapp boş veya 555 dummy ise gerçek numarayı ata
             if (empty($settings['phone']) || str_contains($settings['phone'], '555 55 55') || str_contains($settings['phone'], '0850')) {
-                $settings['phone'] = '0501 379 82 36';
+                $settings['phone'] = '0212 909 42 10';
             }
             if (empty($settings['whatsapp']) || str_contains($settings['whatsapp'], '5555555')) {
-                $settings['whatsapp'] = '905013798236';
+                $settings['whatsapp'] = '905321112233';
             }
 
-            $themeKey = $settings['theme_preset'] ?? env('THEME', 'indigo');
+            $themeKey = $settings['theme_preset'] ?? config('app.theme', 'indigo');
             $themePalette = config("theme.palettes.{$themeKey}", config('theme.palettes.indigo'));
 
             View::share('siteSettings', $settings);
-            View::share('siteMode', env('SITE_MODE', 'core'));
+            View::share('siteMode', $siteMode);
             View::share('currentTheme', $themePalette);
             View::share('currentThemeKey', $themeKey);
         } else {
-            $themeKey = env('THEME', 'indigo');
+            $themeKey = config('app.theme', 'indigo');
             $themePalette = config("theme.palettes.{$themeKey}", config('theme.palettes.indigo'));
 
-            View::share('siteMode', env('SITE_MODE', 'core'));
+            View::share('siteMode', $siteMode);
             View::share('currentTheme', $themePalette);
             View::share('currentThemeKey', $themeKey);
         }
 
-        if ($rootUrl = env('APP_URL', 'http://127.0.0.1:8989')) {
+        if ($rootUrl = config('app.url')) {
             URL::forceRootUrl($rootUrl);
         }
 

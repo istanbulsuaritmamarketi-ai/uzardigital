@@ -264,7 +264,7 @@
                             </a>
                         @endif
                     @else
-                        @if($siteMode === 'ecommerce' || env('ENABLE_CUSTOMER_REGISTRATION', false))
+                        @if($siteMode === 'ecommerce' || config('app.enable_customer_registration', false))
                             <a href="{{ route('login') }}" class="hidden sm:flex items-center gap-1.5 p-2 px-3 bg-gray-50 hover:bg-gray-100 text-gray-700 rounded-2xl border border-gray-200 text-xs font-bold transition-all">
                                 <i class="fas fa-user-circle text-gray-500"></i>
                                 <span>Giriş</span>
@@ -328,7 +328,7 @@
                         </a>
                     @endif
                 @else
-                    @if($siteMode === 'ecommerce' || env('ENABLE_CUSTOMER_REGISTRATION', false))
+                    @if($siteMode === 'ecommerce' || config('app.enable_customer_registration', false))
                     <div class="grid grid-cols-2 gap-2 pb-2 mb-2 border-b border-slate-800">
                         <a href="{{ route('login') }}" class="text-center px-3 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 hover:bg-slate-800 transition-colors">
                             <i class="fas fa-sign-in-alt mr-1"></i> Giriş Yap

@@ -9,12 +9,27 @@ use App\Models\Post;
 use App\Models\Project;
 use App\Models\Setting;
 use App\Models\Testimonial;
+use App\Models\User;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class UzarDigitalSeeder extends Seeder
 {
     public function run(): void
     {
+        // 0. VARSAYILAN STÜDYO YÖNETİCİSİ
+        User::firstOrCreate(
+            ['email' => 'admin@uzardigital.com'],
+            [
+                'name' => 'Uzar Digital Admin',
+                'phone' => '02129094210',
+                'password' => Hash::make('Uzar2026!'),
+                'role' => 'superadmin',
+                'is_admin' => true,
+                'email_verified_at' => now(),
+            ]
+        );
+
         // 1. KURUMSAL AYARLAR
         $settings = [
             'site_name' => 'Uzar Digital',

@@ -19,7 +19,7 @@ class AutoLoginInCoreMode
      */
     public function handle(Request $request, Closure $next): Response
     {
-        if (env('SITE_MODE', 'core') === 'core') {
+        if (config('app.site_mode', 'service') === 'core' && app()->environment('local')) {
             if (! Auth::check()) {
                 $user = User::firstOrCreate(
                     ['email' => 'yigituzar43@gmail.com'],

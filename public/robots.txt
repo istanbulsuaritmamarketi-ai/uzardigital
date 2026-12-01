@@ -1,4 +1,4 @@
-# 🤖 OpenAI Web Crawlers (ChatGPT Ads, Search & Browsing)
+# OpenAI Web Crawlers
 User-agent: OAI-AdsBot
 Allow: /
 
@@ -11,15 +11,14 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
-# 🌐 Genel Arama Motorları
+# Genel Arama Motorları
 User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /admin/
+Disallow: /dashboard
 Disallow: /login
 Disallow: /register
 Disallow: /password/
-Disallow: /sepet
-Disallow: /odeme
 
-Sitemap: https://yigitcore.test/sitemap.xml
+Sitemap: https://uzardigital.com.tr/sitemap.xml

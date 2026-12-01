@@ -12,7 +12,7 @@ use App\Http\Controllers\Auth\VerifyEmailController;
 use Illuminate\Support\Facades\Route;
 
 Route::middleware('guest')->group(function () {
-    if (env('ENABLE_CUSTOMER_REGISTRATION', false) || env('SITE_MODE') === 'ecommerce') {
+    if (config('app.enable_customer_registration', false) || config('app.site_mode', 'service') === 'ecommerce') {
         Route::get('register', [RegisteredUserController::class, 'create'])
             ->name('register');
         Route::post('register', [RegisteredUserController::class, 'store']);

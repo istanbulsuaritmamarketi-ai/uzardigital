@@ -16,7 +16,7 @@ class HomeController extends Controller
 {
     public function index(Request $request)
     {
-        $siteMode = env('SITE_MODE', 'core');
+        $siteMode = config('app.site_mode', 'service');
 
         $siteMatrix = config('site_matrix.sites', [
             [

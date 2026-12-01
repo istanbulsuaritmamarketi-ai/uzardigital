@@ -1,3 +1,105 @@
+@if($siteMode === 'service' || $siteMode === 'corporate')
+<x-frontend-layout 
+    :title="$districtName . ' Mobil Oyun, Uygulama, Yazılım & Meta Ads Ajansı | Uzar Digital'"
+    :description="$districtName . ' bölgesindeki işletmeler ve girişimler için mobil oyun geliştirme, iOS & Android mobil uygulama, kurumsal web yazılımı ve Meta & Google Ads yönetimi.'"
+    :keywords="$districtName . ' yazılım firması, ' . $districtName . ' mobil uygulama geliştirme, ' . $districtName . ' mobil oyun stüdyosu, ' . $districtName . ' meta ads ajansı, ' . $districtName . ' sosyal medya yönetimi'">
+
+    @php
+        $schema = [
+            '@context' => 'https://schema.org',
+            '@type' => 'ProfessionalService',
+            'name' => 'Uzar Digital - ' . $districtName . ' Yazılım & Oyun Stüdyosu',
+            'image' => !empty($siteSettings['logo']) ? asset('storage/' . $siteSettings['logo']) : asset('images/logo.svg'),
+            'telephone' => $siteSettings['phone'] ?? '0212 909 42 10',
+            'email' => $siteSettings['email'] ?? 'info@uzardigital.com',
+            'address' => [
+                '@type' => 'PostalAddress',
+                'addressLocality' => $districtName,
+                'addressRegion' => 'İstanbul',
+                'addressCountry' => 'TR',
+            ],
+            'areaServed' => $districtName . ', İstanbul',
+            'url' => url()->current(),
+        ];
+    @endphp
+    <script type="application/ld+json">
+    {!! json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+    </script>
+
+    <div class="relative bg-slate-950 text-white py-14 sm:py-24 overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-6xl h-96 bg-gradient-to-b from-indigo-600/15 via-purple-600/5 to-transparent blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-14">
+            <nav class="flex items-center gap-2 text-xs text-slate-400">
+                <a href="{{ route('home') }}" class="hover:text-indigo-400 transition-colors">Ana Sayfa</a>
+                <span>/</span>
+                <a href="{{ route('districts.index') }}" class="hover:text-indigo-400 transition-colors">Hizmet Bölgeleri</a>
+                <span>/</span>
+                <span class="text-indigo-300 font-bold">{{ $districtName }}</span>
+            </nav>
+
+            <div class="max-w-3xl space-y-5">
+                <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight text-white">
+                    {{ $districtName }} Mobil Oyun, Mobil Uygulama &amp; Yazılım Çözümleri
+                </h1>
+                <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                    {{ $districtName }} ({{ $districtSide }} Yakası) ve çevresindeki markalar için Unity (C#) ile mobil oyunlar, iOS &amp; Android uygulamalar, kurumsal SaaS yazılımları ve yüksek ROAS odaklı Meta &amp; Google Ads kampanyaları geliştiriyoruz.
+                </p>
+
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a href="{{ route('service.create') }}" class="bg-indigo-600 hover:bg-indigo-500 text-white font-black px-6 py-3.5 rounded-2xl shadow-lg shadow-indigo-600/25 transition-all text-xs sm:text-sm flex items-center gap-2">
+                        <i class="fas fa-file-invoice"></i>
+                        <span>{{ $districtName }} İçin Teklif Al</span>
+                    </a>
+                    <a href="{{ route('projects.index') }}" class="bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-bold px-6 py-3.5 rounded-2xl transition-all text-xs sm:text-sm flex items-center gap-2">
+                        <i class="fas fa-layer-group text-indigo-400"></i>
+                        <span>Projelerimizi İnceleyin</span>
+                    </a>
+                    <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $siteSettings['whatsapp'] ?? '905321112233') }}?text={{ urlencode('Merhaba, ' . $districtName . ' bölgesinden yazılım / reklam projemiz için görüşmek istiyorum.') }}" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-black px-6 py-3.5 rounded-2xl shadow-lg transition-all text-xs sm:text-sm flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-base"></i>
+                        <span>WhatsApp İletişim</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 space-y-2">
+                    <i class="fas fa-gamepad text-indigo-400 text-xl"></i>
+                    <h2 class="text-sm font-black text-white">Mobil Oyun Geliştirme</h2>
+                    <p class="text-xs text-slate-400">Unity 2D/3D, 60 FPS optimizasyonu ve App Store / Google Play yayını.</p>
+                </div>
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 space-y-2">
+                    <i class="fas fa-mobile-screen-button text-cyan-400 text-xl"></i>
+                    <h2 class="text-sm font-black text-white">iOS &amp; Android Uygulama</h2>
+                    <p class="text-xs text-slate-400">Swift, Kotlin ve Flutter ile yüksek hızlı mobil ürünler.</p>
+                </div>
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 space-y-2">
+                    <i class="fas fa-code text-purple-400 text-xl"></i>
+                    <h2 class="text-sm font-black text-white">Web &amp; SaaS Yazılım</h2>
+                    <p class="text-xs text-slate-400">Laravel, API mimarisi ve özel kurumsal yönetim panelleri.</p>
+                </div>
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 space-y-2">
+                    <i class="fas fa-bullhorn text-emerald-400 text-xl"></i>
+                    <h2 class="text-sm font-black text-white">Meta &amp; Google Ads</h2>
+                    <p class="text-xs text-slate-400">{{ $districtName }} ve genelinde performans odaklı dijital büyüme.</p>
+                </div>
+            </div>
+
+            <div class="pt-6 border-t border-slate-900">
+                <h3 class="text-sm font-black text-slate-300 mb-4">Diğer Hizmet Bölgelerimiz</h3>
+                <div class="flex flex-wrap gap-2">
+                    @foreach($allDistricts as $dSlug => $dData)
+                        <a href="{{ route('district.show', $dSlug) }}"
+                           class="text-xs px-3 py-1.5 rounded-xl border transition-all {{ $dSlug === $slug ? 'bg-indigo-600 text-white font-bold border-indigo-500' : 'bg-slate-900 text-slate-300 hover:bg-slate-800 hover:text-white border-slate-800' }}">
+                            {{ $dData['name'] }}
+                        </a>
+                    @endforeach
+                </div>
+            </div>
+        </div>
+    </div>
+</x-frontend-layout>
+@else
 <x-frontend-layout 
     :title="$districtName . ' Su Arıtma Cihazı Satış, Filtre Değişimi & Servis | İstanbul Su Arıtma Marketi'"
     :description="$districtName . ' ilçesinde en kaliteli su arıtma cihazları, orijinal filtre değişim setleri, randevulu ücretsiz montaj ve kapıda ödeme garantisi.'"
@@ -268,3 +370,4 @@
     </div>
 
 </x-frontend-layout>
+@endif

@@ -54,8 +54,8 @@ class ArimoController extends Controller
         }
 
         $settings = Setting::all()->pluck('value', 'key')->toArray();
-        $geminiKey = $settings['gemini_api_key'] ?? env('GEMINI_API_KEY');
-        $openaiKey = $settings['openai_api_key'] ?? env('OPENAI_API_KEY');
+        $geminiKey = $settings['gemini_api_key'] ?? config('services.gemini.key');
+        $openaiKey = $settings['openai_api_key'] ?? config('services.openai.key');
         $aiProvider = $settings['ai_provider'] ?? 'gemini';
 
         // 1. Eğer LLM API anahtarı tanımlıysa yapay zekaya sor

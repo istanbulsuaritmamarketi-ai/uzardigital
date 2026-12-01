@@ -16,7 +16,7 @@ class AuthenticatedSessionController extends Controller
      */
     public function create(): View|RedirectResponse
     {
-        if (env('SITE_MODE', 'core') === 'core') {
+        if (config('app.site_mode', 'service') === 'core' && app()->environment('local')) {
             return redirect()->route('dashboard');
         }
 

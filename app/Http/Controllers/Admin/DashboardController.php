@@ -27,7 +27,7 @@ class DashboardController extends Controller
 {
     public function index(SiteAuditorService $auditor, EcosystemAnalyzerService $analyzer)
     {
-        $siteMode = env('SITE_MODE', 'core');
+        $siteMode = config('app.site_mode', 'service');
         $ecosystemData = $analyzer->scanAll();
 
         // 1. Ekosistem Projeleri

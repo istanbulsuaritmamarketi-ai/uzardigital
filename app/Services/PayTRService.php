@@ -24,10 +24,10 @@ class PayTRService
         $dbSettings = Setting::all()->pluck('value', 'key')->toArray();
         $this->settings = $dbSettings;
 
-        $this->merchantId = $dbSettings['paytr_merchant_id'] ?? env('PAYTR_MERCHANT_ID', '');
-        $this->merchantKey = $dbSettings['paytr_merchant_key'] ?? env('PAYTR_MERCHANT_KEY', '');
-        $this->merchantSalt = $dbSettings['paytr_merchant_salt'] ?? env('PAYTR_MERCHANT_SALT', '');
-        $this->isTest = ($dbSettings['paytr_test_mode'] ?? env('PAYTR_TEST_MODE', '1')) == '1';
+        $this->merchantId = $dbSettings['paytr_merchant_id'] ?? config('services.paytr.merchant_id', '');
+        $this->merchantKey = $dbSettings['paytr_merchant_key'] ?? config('services.paytr.merchant_key', '');
+        $this->merchantSalt = $dbSettings['paytr_merchant_salt'] ?? config('services.paytr.merchant_salt', '');
+        $this->isTest = ($dbSettings['paytr_test_mode'] ?? config('services.paytr.test_mode', '1')) == '1';
     }
 
     /**
@@ -52,7 +52,7 @@ class PayTRService
             ];
         }
 
-        $appHost = parse_url(config('app.url', 'http://yigit-core.test'), PHP_URL_HOST) ?: 'yigit-core.test';
+        $appHost = parse_url(config('app.url', 'https://uzardigital.com.tr'), PHP_URL_HOST) ?: 'uzardigital.com.tr';
         $email = $order->customer->email ?? ('musteri_'.$order->id.'@'.$appHost);
         $paymentAmount = (int) round($order->total_amount * 100); // Kuruş cinsinden (örn: 9500 TL -> 950000)
         $userName = $order->customer_name ?: 'Değerli Müşteri';

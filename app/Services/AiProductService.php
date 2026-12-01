@@ -27,8 +27,8 @@ class AiProductService
 
         $companyName = $settings['company_name'] ?? ($settings['site_title'] ?? 'İstanbul Su Arıtma Marketi');
         $provider = $settings['ai_provider'] ?? 'gemini';
-        $geminiKey = $settings['gemini_api_key'] ?? env('GEMINI_API_KEY');
-        $openaiKey = $settings['openai_api_key'] ?? env('OPENAI_API_KEY');
+        $geminiKey = $settings['gemini_api_key'] ?? config('services.gemini.key');
+        $openaiKey = $settings['openai_api_key'] ?? config('services.openai.key');
 
         $basePrompt = $settings['ai_system_prompt'] ?? "Sen {$companyName} firmasının kıdemli e-ticaret metin yazarı ve su arıtma uzmanısın. Ham ürün verilerini inceleyerek firmamıza özel, güven veren, satış odaklı ve SEO uyumlu hale getir.";
 
@@ -545,7 +545,7 @@ class AiProductService
      */
     public static function generateImage(string $prompt): ?string
     {
-        $openaiKey = Setting::where('key', 'openai_api_key')->value('value') ?? env('OPENAI_API_KEY');
+        $openaiKey = Setting::where('key', 'openai_api_key')->value('value') ?? config('services.openai.key');
 
         try {
             // 1. OpenAI DALL-E 3 varsa öncelikli olarak kullan
@@ -604,7 +604,7 @@ class AiProductService
             return null;
         }
 
-        $geminiKey = Setting::where('key', 'gemini_api_key')->value('value') ?? env('GEMINI_API_KEY');
+        $geminiKey = Setting::where('key', 'gemini_api_key')->value('value') ?? config('services.gemini.key');
         $model = Setting::where('key', 'ai_model')->value('value') ?? 'gemini-3.6-flash';
 
         $generatedPrompt = null;
@@ -732,7 +732,7 @@ CRITICAL INSTRUCTIONS:
             return null;
         }
 
-        $removeBgKey = Setting::where('key', 'removebg_api_key')->value('value') ?? env('REMOVEBG_API_KEY');
+        $removeBgKey = Setting::where('key', 'removebg_api_key')->value('value') ?? config('services.removebg.key');
 
         try {
             $imageData = null;

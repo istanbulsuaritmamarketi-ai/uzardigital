@@ -6,7 +6,7 @@
             <i class="fas {{ $siteMode === 'core' ? 'fa-microchip' : ($siteMode === 'corporate' ? 'fa-building' : ($siteMode === 'service' ? 'fa-gamepad' : 'fa-crown')) }}"></i>
         </div>
         <div class="overflow-hidden">
-            <span class="text-sm font-bold tracking-tight leading-tight block truncate">{{ config('app.name', 'Yiğit Core') }}</span>
+            <span class="text-sm font-bold tracking-tight leading-tight block truncate">{{ config('app.name', 'Uzar Digital') }}</span>
             @if($siteMode === 'core')
                 <span class="inline-flex items-center gap-1 px-1.5 py-0.5 mt-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-indigo-950/90 text-indigo-300 border border-indigo-700/80">
                     <span class="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse"></span>

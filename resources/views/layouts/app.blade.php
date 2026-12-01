@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="csrf-token" content="{{ csrf_token() }}">
 
-        <title>{{ config('app.name', 'Yiğit Core') }} | Yönetim Paneli</title>
+        <title>{{ config('app.name', 'Uzar Digital') }} | Yönetim Paneli</title>
 
         <!-- Standalone Desktop App / PWA Meta -->
         <link rel="manifest" href="{{ asset('manifest.json') }}">
@@ -13,7 +13,7 @@
         <meta name="mobile-web-app-capable" content="yes">
         <meta name="apple-mobile-web-app-capable" content="yes">
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-        <meta name="apple-mobile-web-app-title" content="Yiğit Core">
+        <meta name="apple-mobile-web-app-title" content="Uzar Digital">
 
         <!-- Favicon -->
         @if(!empty($siteSettings['favicon']))
@@ -83,7 +83,7 @@
                             </div>
                         @else
                             <h1 class="text-sm font-bold text-gray-900 tracking-tight truncate">
-                                {{ config('app.name', 'Yiğit Core') }}
+                                {{ config('app.name', 'Uzar Digital') }}
                             </h1>
                         @endisset
                     </div>

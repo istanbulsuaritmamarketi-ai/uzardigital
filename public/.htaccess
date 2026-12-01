@@ -5,16 +5,6 @@
 
     RewriteEngine On
 
-    # 1. HTTP -> HTTPS 301 (Sadece Canlı Domainde Çalışır, Yerel Hostlara Asla Dokunmaz)
-    RewriteCond %{HTTP_HOST} ^(www\.)?istanbulsuaritmamarketi\.com [NC]
-    RewriteCond %{HTTPS} off
-    RewriteCond %{HTTP:X-Forwarded-Proto} !https
-    RewriteRule ^ https://istanbulsuaritmamarketi.com%{REQUEST_URI} [L,R=301]
-
-    # 2. WWW -> NON-WWW 301 Kalıcı Yönlendirme (Sadece Canlı Domain)
-    RewriteCond %{HTTP_HOST} ^www\.istanbulsuaritmamarketi\.com [NC]
-    RewriteRule ^ https://istanbulsuaritmamarketi.com%{REQUEST_URI} [L,R=301]
-
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]

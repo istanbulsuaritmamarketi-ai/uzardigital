@@ -35,4 +35,23 @@ return [
         ],
     ],
 
+    'gemini' => [
+        'key' => env('GEMINI_API_KEY'),
+    ],
+
+    'openai' => [
+        'key' => env('OPENAI_API_KEY'),
+    ],
+
+    'removebg' => [
+        'key' => env('REMOVEBG_API_KEY'),
+    ],
+
+    'paytr' => [
+        'merchant_id' => env('PAYTR_MERCHANT_ID', ''),
+        'merchant_key' => env('PAYTR_MERCHANT_KEY', ''),
+        'merchant_salt' => env('PAYTR_MERCHANT_SALT', ''),
+        'test_mode' => env('PAYTR_TEST_MODE', '1'),
+    ],
+
 ];

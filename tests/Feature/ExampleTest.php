@@ -17,5 +17,7 @@ class ExampleTest extends TestCase
         $response = $this->get('/');
 
         $response->assertStatus(200);
+        $response->assertSee('Mobil Oyun, Uygulama');
+        $response->assertDontSee('Yiğit Core — Master Altyapı');
     }
 }

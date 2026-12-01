@@ -13,8 +13,7 @@ class AdminRedirectTest extends TestCase
     public function test_guest_accessing_dashboard_is_redirected_to_login(): void
     {
         $response = $this->get('/dashboard');
-        // In core mode, developer has zero login barrier and gets direct access (200 OK)
-        $response->assertStatus(200);
+        $response->assertRedirect(route('login'));
     }
 
     public function test_admin_redirect_shortcuts(): void
@@ -60,8 +59,7 @@ class AdminRedirectTest extends TestCase
         ]);
 
         $response = $this->actingAs($customer)->get('/dashboard');
-        // In core mode, workbench is open to developer inspection
-        $response->assertStatus(200);
+        $response->assertStatus(403);
     }
 
     public function test_admin_login_redirects_to_dashboard(): void

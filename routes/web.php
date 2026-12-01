@@ -112,7 +112,7 @@ Route::get('/admin', fn () => redirect()->route('dashboard'));
 Route::get('/admin/dashboard', fn () => redirect()->route('dashboard'));
 Route::get('/yonetim', fn () => redirect()->route('dashboard'));
 
-$isCoreMode = env('SITE_MODE', 'core') === 'core';
+$isCoreMode = config('app.site_mode', 'service') === 'core' && app()->environment('local');
 $adminAuthMiddleware = $isCoreMode ? ['auto_auth'] : ['auth', IsAdmin::class];
 
 Route::get('/dashboard', [DashboardController::class, 'index'])

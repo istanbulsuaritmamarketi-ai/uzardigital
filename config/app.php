@@ -13,7 +13,15 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'Laravel'),
+    'name' => env('APP_NAME', 'Uzar Digital'),
+
+    'site_mode' => env('SITE_MODE', 'service'),
+
+    'theme' => env('THEME', 'indigo'),
+
+    'enable_customer_registration' => (bool) env('ENABLE_CUSTOMER_REGISTRATION', false),
+
+    'google_ads_id' => env('GOOGLE_ADS_ID', 'AW-307666873'),
 
     /*
     |--------------------------------------------------------------------------

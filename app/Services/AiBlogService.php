@@ -26,8 +26,8 @@ class AiBlogService
 
         $companyName = $settings['company_name'] ?? ($settings['site_title'] ?? 'İstanbul Su Arıtma Marketi');
         $provider = $settings['ai_provider'] ?? 'gemini';
-        $geminiKey = $settings['gemini_api_key'] ?? env('GEMINI_API_KEY');
-        $openaiKey = $settings['openai_api_key'] ?? env('OPENAI_API_KEY');
+        $geminiKey = $settings['gemini_api_key'] ?? config('services.gemini.key');
+        $openaiKey = $settings['openai_api_key'] ?? config('services.openai.key');
 
         $basePrompt = "Sen {$companyName} firmasının kıdemli blog editörü, su arıtma ve filtreleme teknolojileri uzmanısın. Okuyucuya rehberlik eden, güven veren, akıcı, SEO uyumlu ve bilgilendirici blog makaleleri hazırlarsın.";
 

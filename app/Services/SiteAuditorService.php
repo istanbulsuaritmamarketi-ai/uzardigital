@@ -23,7 +23,7 @@ class SiteAuditorService
      */
     public function runFullAudit(): array
     {
-        $siteMode = env('SITE_MODE', 'corporate');
+        $siteMode = config('app.site_mode', 'service');
         $siteSettings = Setting::all()->pluck('value', 'key')->toArray();
 
         $bugs = [];
@@ -72,7 +72,7 @@ class SiteAuditorService
         }
 
         // Google Ads / Analytics Kontrolü
-        $googleAdsId = $siteSettings['google_ads_id'] ?? env('GOOGLE_ADS_ID');
+        $googleAdsId = $siteSettings['google_ads_id'] ?? config('app.google_ads_id');
         if (empty($googleAdsId)) {
             $ideas[] = [
                 'type' => 'idea',
@@ -187,7 +187,7 @@ class SiteAuditorService
             }
 
             // PayTR Kontrolü
-            $paytrMerchantId = env('PAYTR_MERCHANT_ID');
+            $paytrMerchantId = config('services.paytr.merchant_id');
             if (empty($paytrMerchantId) || $paytrMerchantId === 'XXXXXX') {
                 $warnings[] = [
                     'type' => 'warning',
@@ -221,7 +221,7 @@ class SiteAuditorService
         // 4. KURUMSAL & PORTFÖY DENETİMİ (Kurumsal Modundaysa)
         // =====================================================================
         if ($siteMode === 'corporate' || $siteMode === 'service') {
-            $allowRegistration = env('ENABLE_CUSTOMER_REGISTRATION', false);
+            $allowRegistration = config('app.enable_customer_registration', false);
             if ($allowRegistration) {
                 $warnings[] = [
                     'type' => 'warning',
@@ -379,7 +379,7 @@ class SiteAuditorService
      */
     public function crawlAndAuditUrls(): array
     {
-        $siteMode = env('SITE_MODE', 'corporate');
+        $siteMode = config('app.site_mode', 'service');
         $kernel = app()->make(Kernel::class);
 
         // 1. Taranacak örnek sayfa havuzunu toparla
