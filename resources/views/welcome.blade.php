@@ -722,9 +722,9 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                         @foreach($featuredProjects as $project)
                             <div class="bg-slate-900/90 rounded-3xl overflow-hidden border border-slate-800 hover:border-indigo-500/50 shadow-xl transition-all duration-300 flex flex-col group hover:-translate-y-1">
-                                <div class="relative h-60 overflow-hidden bg-slate-950 flex items-center justify-center">
+                                <div class="relative h-60 overflow-hidden bg-gradient-to-br from-slate-950 via-[#0b1222] to-slate-950 border-b border-slate-800/80 pt-12 pb-12 px-8 flex items-center justify-center">
                                     @if($project->featured_image_url)
-                                        <img src="{{ $project->featured_image_url }}" alt="{{ $project->title }}" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+                                        <img src="{{ $project->featured_image_url }}" alt="{{ $project->title }}" class="max-h-full max-w-full w-auto h-auto object-contain rounded-2xl group-hover:scale-105 transition-transform duration-500">
                                     @else
                                         <div class="w-full h-full flex items-center justify-center bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-indigo-400">
                                             <i class="fas fa-terminal text-5xl opacity-40"></i>

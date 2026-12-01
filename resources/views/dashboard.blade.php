@@ -683,9 +683,9 @@
                     @forelse($recentProjects as $proj)
                         <div class="bg-slate-50/80 rounded-xl p-3 border border-slate-200/80 hover:border-indigo-300 transition flex flex-col justify-between space-y-2 group">
                             <div class="space-y-1.5">
-                                <div class="w-full h-24 rounded-lg bg-slate-200 overflow-hidden relative">
+                                <div class="w-full h-24 rounded-lg bg-slate-900 p-3 pt-5 overflow-hidden relative flex items-center justify-center">
                                     @if($proj->featured_image_url)
-                                        <img src="{{ $proj->featured_image_url }}" alt="{{ $proj->title }}" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300">
+                                        <img src="{{ $proj->featured_image_url }}" alt="{{ $proj->title }}" class="max-w-full max-h-full w-auto h-auto object-contain rounded-lg group-hover:scale-105 transition duration-300">
                                     @else
                                         <div class="w-full h-full flex items-center justify-center bg-indigo-900/10 text-indigo-400">
                                             <i class="fas fa-gamepad text-2xl"></i>

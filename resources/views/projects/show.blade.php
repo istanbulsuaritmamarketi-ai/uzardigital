@@ -47,10 +47,10 @@
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
                 <!-- Sol / Ana Alan (Görsel, Açıklama, Galeri) -->
                 <div class="lg:col-span-2 space-y-8">
-                    <!-- Ana Görsel -->
-                    <div class="rounded-3xl overflow-hidden bg-slate-900 shadow-xl border border-slate-800">
+                    <!-- Ana Görsel / Marka Logosu -->
+                    <div class="rounded-3xl overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 shadow-xl border border-slate-800 h-64 sm:h-80 p-8 sm:p-12 flex items-center justify-center">
                         @if($project->featured_image_url)
-                            <img src="{{ $project->featured_image_url }}" alt="{{ $project->title }}" class="w-full h-auto max-h-[560px] object-contain mx-auto">
+                            <img src="{{ $project->featured_image_url }}" alt="{{ $project->title }}" class="max-h-full max-w-full w-auto h-auto object-contain rounded-2xl mx-auto">
                         @else
                             <div class="w-full h-96 flex items-center justify-center bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-indigo-400/40">
                                 <i class="fas fa-layer-group text-6xl"></i>

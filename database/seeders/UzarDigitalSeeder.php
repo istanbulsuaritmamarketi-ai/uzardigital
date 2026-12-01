@@ -115,7 +115,7 @@ class UzarDigitalSeeder extends Seeder
                 'category' => 'Mobil Uygulama & Web',
                 'location' => 'itupetek.com.tr',
                 'status' => 'Tamamlandı (Yayında)',
-                'featured_image' => 'images/projects/petek-itu-kovan.png',
+                'featured_image' => 'images/projects/petek-itu-kovan-logo.png',
                 'summary' => 'İTÜ öğrencileri için geliştirilmiş; hibrit sosyal akış, dikey Reels video, canlı yemekhane menüsü, kampüs radarı, ring takip ve akademi modüllerini barındıran iOS, Android ve Web platformu.',
                 'description' => "PETEK (İTÜ Kovan), İstanbul Teknik Üniversitesi öğrencilerinin kampüs yaşamını tek noktada toplayan, React Native / Expo tabanlı mobil uygulama ve Web SPA ekosistemidir.\n\nÖne Çıkan Modüller ve Mühendislik Detayları:\n• Akış & İTÜ Reels: Son 24-48 saat etkileşim ağırlıklı hibrit akış algoritması, başa sabitleme, dikey swipe Reels video oynatıcı, @mention etiketlemeli thread yanıtları ve birebir anlık mesajlaşma (DM).\n• Kampüs Radarı & Canlı Yemekhane: Mustafa İnan Kütüphanesi kat/salon radarı, GPS Geofence kampüs varlık doğrulaması, 140ms paralel BİDB/SKS yemekhane crawler'ı, kalori değerleri ve öğrenci puanlama sistemi.\n• İTÜ Ring & Akademi: Kampüs ring servis saatleri, 16 Fakülte 50+ bölüm senkronu, hoca değerlendirme, haftalık ders programı ve Odak Odaları (Focus Timer).\n• Kulüp Hesapları & Yerel Widget: Tek tıkla kulüp hesabına geçiş, Google Play Store (.aab) derlemesi ve gerçek Android 4x2 ana ekran widget'ı (PetekSmartWidgetProvider).\n• Güvenlik & Moderasyon: @itu.edu.tr 6 haneli e-posta PIN doğrulama, rol bazlı yetkilendirme (RBAC) ve çok katmanlı Arı Muhafız NSFW/argo filtreleme kalkanı.",
                 'specifications' => [
@@ -137,7 +137,7 @@ class UzarDigitalSeeder extends Seeder
                 'category' => 'E-Ticaret & Yazılım',
                 'location' => 'aksaraydestecicekcilik.com',
                 'status' => 'Tamamlandı (Yayında)',
-                'featured_image' => 'images/projects/deste-cicekcilik.jpg',
+                'featured_image' => 'images/projects/deste-cicekcilik-logo.png',
                 'summary' => '"Kendi Buketini Tasarla" sihirbazı, yola çıkmadan önce WhatsApp fotoğraf onaylı Atölye/Usta ekranı, AI kart notu asistanı ve PayTR 3D Secure ödeme altyapısına sahip çiçek e-ticaret sistemi.',
                 'description' => "Deste Çiçekçilik için Aksaray içi aynı gün hızlı teslimat ve uçtan uca atölye operasyonunu dijitalleştiren özel e-ticaret platformudur.\n\nÖne Çıkan Modüller ve Özellikler:\n• Kendi Buketini Tasarla Sihirbazı: Müşterilerin gül, orkide, ambalaj ve ek ürünleri seçerek anlık görsel ve fiyatla kendi buketini oluşturduğu interaktif modül.\n• Atölye (Usta KDS) & WhatsApp Ön Onayı: Ödemesi tamamlanan siparişlerin düştüğü atölye hazırlama sırası; kurye yola çıkmadan önce hazırlanan buketin fotoğrafını müşteriye WhatsApp üzerinden onaylatma akışı.\n• AI Kart Notu & Dijital Kart: Yapay zeka destekli özel çiçek notu öneri asistanı ve QR / dijital hediye kartı modülü.\n• Ödeme & Bildirim Otomasyonu: Tutar doğrulamalı PayTR 3D Secure Sanal POS, kapıda ödeme, Netgsm REST v2 SMS otomasyonu ve WhatsApp bildirimleri.\n• Yönetim Araçları: Mahalle bazlı dinamik kurye ücreti, teslimat saat dilimleri, toplu fiyat/kampanya yönetimi ve Feature Flag kontrolü.",
                 'specifications' => [
@@ -159,7 +159,7 @@ class UzarDigitalSeeder extends Seeder
                 'category' => 'E-Ticaret & Yazılım',
                 'location' => 'istanbulsuaritmamarketi.com',
                 'status' => 'Tamamlandı (Yayında)',
-                'featured_image' => 'images/projects/istanbul-su-aritma-marketi.jpg',
+                'featured_image' => 'images/projects/istanbul-su-aritma-marketi-logo.jpg',
                 'summary' => 'Arimo AI cihaz danışmanı, 3 soruda cihaz bulucu sihirbazı, damacana tasarruf hesaplayıcı, 39 ilçe yerel SEO sayfaları ve periyodik filtre bakım CRM\'i içeren yüksek dönüşümlü platform.',
                 'description' => "İstanbul Su Arıtma Marketi (İSAM) için geliştirilen; günlük teknik servis operasyonu ile online cihaz/filtre satışını birleştiren tam teşekküllü Laravel e-ticaret ve CRM platformudur.\n\nÖne Çıkan Modüller ve Mühendislik Detayları:\n• Dönüşüm & Etkileşim Araçları: Arimo AI akıllı cihaz tavsiye asistanı, 3 Soruda Doğru Model sihirbazı, Damacana vs Arıtma yıllık amortisman hesaplayıcı, Marka/Filtre bulucu ve promosyon hediye motoru.\n• Hızlı Sipariş & Ödeme Hattı: Kayıtsız tek tık sipariş akışı, PayTR 3D Secure iFrame Sanal POS, kapıda nakit/POS tahsilat ve canlı Sipariş Takip (/siparis-takip) ekranı.\n• Periyodik Bakım CRM: 6 ve 12 aylık filtre değişim sayaçları, randevulu ücretsiz montaj takvimi ve tek tıkla WhatsApp bakım hatırlatma tetikleyicisi.\n• Yerel SEO & Performans: İstanbul'un 39 ilçesine özel iniş sayfaları, Google Merchant Center XML feed, OAI-AdsBot/ChatGPT uyumlu robots.txt, GTM & Google Ads dönüşüm pikseli, WebP optimizasyonu (Mobil PageSpeed 96/100, SEO 100/100) ve Cloudflare Edge Cache.",
                 'specifications' => [
@@ -181,7 +181,7 @@ class UzarDigitalSeeder extends Seeder
                 'category' => 'E-Ticaret & Yazılım',
                 'location' => 'tazebuketler.com',
                 'status' => 'Tamamlandı (Yayında)',
-                'featured_image' => 'images/projects/tazebuketler.jpg',
+                'featured_image' => 'images/projects/tazebuketler-logo.png',
                 'summary' => 'Türkiye\'nin 81 il ve 974 ilçesine dinamik teslimat motoru, Kendi Buketini Oluştur sihirbazı, 8 bölmeli A4 teslimat fişi ve Google Yorum senkronizasyonlu yeni nesil çiçek e-ticaret sitesi.',
                 'description' => "TazeBuketler.com için marka kimliğinden 81 il teslimat lojistiğine kadar uçtan uca geliştirilmiş çiçek & hediye e-ticaret sistemidir.\n\nÖne Çıkan Modüller ve Özellikler:\n• 81 İl / 974 İlçe Teslimat Motoru: İl-ilçe hiyerarşili dinamik adres ve kurye teslimat saat dilimi seçimi (Bugün / Yarın / İleri Tarih 4 zaman dilimi).\n• Kendi Buketini Oluştur & Stüdyo Katalog: Müşteri tarafından özelleştirilebilir buket tasarımı, canlı vitrin kartları ve sipariş takip ekranı.\n• Atölye & Yazdırma Otomasyonu: Usta hazırlama sırası (Workshop) ve çiçekçilere özel 8 bölmeli A4/termal sipariş & kart notu fişi.\n• AI İçerik & Google Yorum Senkronu: Yapay zeka ürün/blog içerik üreteci, Google Places yorum senkronizasyonu, toplu fiyatlandırma, PayTR sanal POS ve 419 CSRF oturum zırhı.",
                 'specifications' => [
@@ -203,7 +203,7 @@ class UzarDigitalSeeder extends Seeder
                 'category' => 'E-Ticaret & Yazılım',
                 'location' => 'istanbulcicekevi.com',
                 'status' => 'Tamamlandı (Yayında)',
-                'featured_image' => 'images/projects/istanbul-cicek-evi.jpg',
+                'featured_image' => 'images/projects/istanbul-cicek-evi-logo.png',
                 'summary' => 'Özgün altın sonsuzluk & papatya logosu, dinamik kampanya bannerları, İstanbul 39 ilçe teslimat saat dilimi ve toplu fiyat yönetim paneliyle butik çiçek e-ticaret sitesi.',
                 'description' => "İstanbul Çiçek Evi için gül buketleri, orkide & saksı bitkileri ve açılış/düğün çelenklerine özel tasarlanmış e-ticaret platformudur.\n\nÖne Çıkan Özellikler ve Teknik Mimari:\n• Özel Vitrin & Kampanya Bannerları: Bugün Fiyatı Düşenler, En Trend Orkide & Saksı Bitkileri ve Açılış & Düğün Çelengi için yüksek dönüşümlü vitrin kartları ve mobil 2'li ürün ızgarası.\n• 39 İlçe Teslimat & Kurye Motoru: İlçe bazlı teslimat ücreti, saat dilimi seçimi ve özel aranjmanlar için tek tıkla WhatsApp destek entegrasyonu.\n• Ödeme & Toplu Yönetim: PayTR 3D Secure iFrame sanal POS, tüm kataloğa tek tıkla % veya TL bazlı toplu zam/indirim paneli (/admin/pricing/bulk) ve 6698 KVKK / Mesafeli Satış sözleşmesi yönetimi.",
                 'specifications' => [
@@ -225,7 +225,7 @@ class UzarDigitalSeeder extends Seeder
                 'category' => 'Kurumsal Web',
                 'location' => 'onurinsaatgayrimenkul.com.tr',
                 'status' => 'Tamamlandı (Yayında)',
-                'featured_image' => 'images/projects/onur-insaat-gayrimenkul.jpg',
+                'featured_image' => 'images/projects/onur-insaat-gayrimenkul-logo.jpg',
                 'summary' => 'İnşaat, müteahhitlik ve gayrimenkul yatırımları için özel altın/antrasit kurumsal kimlik, tam ekran şantiye arka planlı vitrin ve konum odaklı iletişim altyapısı.',
                 'description' => "Onur İnşaat Gayrimenkul için geliştirilen, firmanın saha gücünü ve güvenilir müteahhitlik kimliğini öne çıkaran kurumsal tanıtım web sitesidir.\n\nÖne Çıkan Özellikler:\n• Kurumsal Görsel Kimlik: Şantiye ve mimari görsellerle bütünleşen tam ekran hero vitrini, özel altın-siyah kurumsal logo entegrasyonu ve modern tipografi.\n• Temel Sayfa Mimarisi: Hızlı gezinme menüsü (Ana Sayfa, Hakkımızda, İletişim), firma tanıtımı, proje ve hizmet tanıtım alanları.\n• Yerel SEO & Mobil Uyum: İstanbul konum meta etiketleri (ICBM / geo.position), doğrudan arama telefon bağlantısı ve tüm ekran boyutlarına duyarlı responsive yapı.",
                 'specifications' => [
@@ -247,7 +247,7 @@ class UzarDigitalSeeder extends Seeder
                 'category' => 'E-Ticaret & Yazılım',
                 'location' => 'cicekcibiziz.com.tr',
                 'status' => 'Tamamlandı (Yayında)',
-                'featured_image' => 'images/projects/cicekcibiziz.jpg',
+                'featured_image' => 'images/projects/cicekcibiziz-logo.png',
                 'summary' => 'Mega menülü çoklu kategori yapısı (Gönderime Göre, Çeşide Göre, Çikolata & Peluş, Sepet Çiçekleri), canlı ürün arama ve sepet/sipariş takip akışına sahip online çiçek mağazası.',
                 'description' => "Türkiye geneli online çiçek, orkide, sepet çiçeği ve çikolata/peluş gönderimi sunan ÇiçekçiBiziz e-ticaret platformudur.\n\nÖne Çıkan Özellikler:\n• Akıllı Mega Menü Kategorizasyonu: Gönderim amacına göre, çiçek çeşidine göre, hazırlanış şekline göre (Sepet Çiçekleri, Ayaklı Sepet), Çikolata/Peluş ve özel günlere göre hızlı erişim menüsü.\n• Hızlı Arama & Vitrin Kartları: Kategori ve ürün içinde anlık arama çubuğu, net TL fiyat/kuruş gösterimi ve yüksek çözünürlüklü beyaz fonlu ürün kartları.\n• Sipariş & Teslimat Ağı: Türkiye geneli çok bölgeli gönderim kapsamı, sepet yönetimi ve anlık sipariş takip sayfası.",
                 'specifications' => [

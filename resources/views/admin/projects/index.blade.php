@@ -33,9 +33,9 @@
                         @forelse($projects as $p)
                             <tr class="hover:bg-gray-50/50 transition">
                                 <td class="py-4 px-6">
-                                    <div class="w-16 h-12 rounded-xl bg-gray-100 overflow-hidden border border-gray-200 shrink-0">
+                                    <div class="w-16 h-12 rounded-xl bg-slate-900 p-1.5 overflow-hidden border border-slate-800 flex items-center justify-center shrink-0">
                                         @if($p->featured_image_url)
-                                            <img src="{{ $p->featured_image_url }}" alt="{{ $p->title }}" class="w-full h-full object-cover object-top">
+                                            <img src="{{ $p->featured_image_url }}" alt="{{ $p->title }}" class="max-w-full max-h-full w-auto h-auto object-contain rounded-lg">
                                         @else
                                             <div class="w-full h-full flex items-center justify-center text-gray-400">
                                                 <i class="fas fa-building text-base"></i>
