@@ -28,7 +28,14 @@
                         </p>
                     @endif
                 </div>
-                <div class="flex items-center gap-3 shrink-0">
+                <div class="flex flex-wrap items-center gap-3 shrink-0">
+                    @if($project->live_url)
+                        <a href="{{ $project->live_url }}" target="_blank" rel="noopener noreferrer"
+                            class="px-5 py-3 bg-indigo-600 hover:bg-indigo-500 text-white rounded-xl font-black text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-indigo-600/25 transition-all">
+                            <i class="fas fa-arrow-up-right-from-square text-sm"></i>
+                            <span>Canlı Siteyi Ziyaret Et</span>
+                        </a>
+                    @endif
                     <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $siteSettings['whatsapp'] ?? '905321112233') }}?text={{ urlencode('Merhaba, ' . $project->title . ' projesi hakkında bilgi ve teklif almak istiyorum.') }}" target="_blank"
                         class="px-5 py-3 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-black text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-emerald-600/25 transition-all">
                         <i class="fab fa-whatsapp text-lg"></i>
@@ -41,9 +48,9 @@
                 <!-- Sol / Ana Alan (Görsel, Açıklama, Galeri) -->
                 <div class="lg:col-span-2 space-y-8">
                     <!-- Ana Görsel -->
-                    <div class="rounded-3xl overflow-hidden bg-slate-950 shadow-xl border border-slate-800">
-                        @if($project->featured_image)
-                            <img src="{{ asset('storage/' . $project->featured_image) }}" alt="{{ $project->title }}" class="w-full h-auto max-h-[500px] object-cover">
+                    <div class="rounded-3xl overflow-hidden bg-slate-900 shadow-xl border border-slate-800">
+                        @if($project->featured_image_url)
+                            <img src="{{ $project->featured_image_url }}" alt="{{ $project->title }}" class="w-full h-auto max-h-[560px] object-contain mx-auto">
                         @else
                             <div class="w-full h-96 flex items-center justify-center bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-indigo-400/40">
                                 <i class="fas fa-layer-group text-6xl"></i>
@@ -65,9 +72,12 @@
                             <h2 class="text-xl font-black text-white mb-4 pb-2 border-b border-slate-800">Proje Görselleri</h2>
                             <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
                                 @foreach($project->gallery as $img)
-                                    <a href="{{ asset('storage/' . $img) }}" target="_blank" class="rounded-2xl overflow-hidden h-36 bg-slate-950 border border-slate-800 group block">
-                                        <img src="{{ asset('storage/' . $img) }}" alt="Galeri" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                                    </a>
+                                    @php $galleryUrl = $project->resolveImageUrl($img); @endphp
+                                    @if($galleryUrl)
+                                        <a href="{{ $galleryUrl }}" target="_blank" class="rounded-2xl overflow-hidden h-36 bg-slate-950 border border-slate-800 group block">
+                                            <img src="{{ $galleryUrl }}" alt="Galeri" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                                        </a>
+                                    @endif
                                 @endforeach
                             </div>
                         </div>

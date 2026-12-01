@@ -34,8 +34,8 @@
                             <tr class="hover:bg-gray-50/50 transition">
                                 <td class="py-4 px-6">
                                     <div class="w-16 h-12 rounded-xl bg-gray-100 overflow-hidden border border-gray-200 shrink-0">
-                                        @if($p->featured_image)
-                                            <img src="{{ asset('storage/' . $p->featured_image) }}" alt="{{ $p->title }}" class="w-full h-full object-cover">
+                                        @if($p->featured_image_url)
+                                            <img src="{{ $p->featured_image_url }}" alt="{{ $p->title }}" class="w-full h-full object-cover object-top">
                                         @else
                                             <div class="w-full h-full flex items-center justify-center text-gray-400">
                                                 <i class="fas fa-building text-base"></i>

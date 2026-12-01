@@ -107,7 +107,7 @@ class HomeController extends Controller
         $homeCat1 = $homeCat1Id ? Category::find($homeCat1Id) : $categories->first();
         $homeCat2 = $homeCat2Id ? Category::find($homeCat2Id) : $categories->skip(1)->first();
 
-        $featuredProjects = Project::where('is_active', true)->orderBy('sort_order')->take(6)->get();
+        $featuredProjects = Project::where('is_active', true)->where('is_featured', true)->orderBy('sort_order')->take(9)->get();
         $latestPosts = Post::where('is_published', true)->latest()->take(3)->get();
         $testimonials = Testimonial::where('is_active', true)->take(3)->get();
 

@@ -40,8 +40,8 @@
                     @foreach($projects as $project)
                         <div class="bg-slate-900/90 rounded-3xl overflow-hidden border border-slate-800 hover:border-indigo-500/50 shadow-xl transition-all duration-300 flex flex-col group hover:-translate-y-1">
                             <div class="relative h-64 overflow-hidden bg-slate-950">
-                                @if($project->featured_image)
-                                    <img src="{{ asset('storage/' . $project->featured_image) }}" alt="{{ $project->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                @if($project->featured_image_url)
+                                    <img src="{{ $project->featured_image_url }}" alt="{{ $project->title }}" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
                                 @else
                                     <div class="w-full h-full flex items-center justify-center bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-indigo-400">
                                         <i class="fas fa-layer-group text-4xl opacity-50"></i>

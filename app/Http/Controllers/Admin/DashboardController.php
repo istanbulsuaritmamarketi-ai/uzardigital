@@ -440,7 +440,7 @@ class DashboardController extends Controller
         $pendingServicesCount = ServiceRequest::where('status', 'pending')->count();
         $recentMessages = ContactMessage::latest()->take(6)->get();
         $unreadMessagesCount = ContactMessage::where('is_read', 0)->count();
-        $recentProjects = Project::latest()->take(6)->get();
+        $recentProjects = Project::orderBy('sort_order')->take(8)->get();
         $recentPosts = Post::latest()->take(5)->get();
         $recentLeads = Lead::latest()->take(5)->get();
         $totalTestimonials = Testimonial::count();

@@ -66,9 +66,9 @@
 
                 <div class="md:col-span-2">
                     <label class="block text-xs font-bold text-gray-700 mb-1">Ana Proje Görseli</label>
-                    @if($project->featured_image)
+                    @if($project->featured_image_url)
                         <div class="mb-2">
-                            <img src="{{ asset('storage/' . $project->featured_image') }}" alt="{{ $project->title }}" class="h-24 w-36 object-cover rounded-xl border border-gray-200">
+                            <img src="{{ $project->featured_image_url }}" alt="{{ $project->title }}" class="h-24 w-36 object-cover object-top rounded-xl border border-gray-200">
                         </div>
                     @endif
                     <input type="file" name="featured_image" accept="image/*"

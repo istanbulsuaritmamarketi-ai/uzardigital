@@ -679,13 +679,13 @@
                     </div>
                 </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
                     @forelse($recentProjects as $proj)
                         <div class="bg-slate-50/80 rounded-xl p-3 border border-slate-200/80 hover:border-indigo-300 transition flex flex-col justify-between space-y-2 group">
                             <div class="space-y-1.5">
                                 <div class="w-full h-24 rounded-lg bg-slate-200 overflow-hidden relative">
-                                    @if($proj->featured_image)
-                                        <img src="{{ asset('storage/' . $proj->featured_image) }}" alt="{{ $proj->title }}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                    @if($proj->featured_image_url)
+                                        <img src="{{ $proj->featured_image_url }}" alt="{{ $proj->title }}" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300">
                                     @else
                                         <div class="w-full h-full flex items-center justify-center bg-indigo-900/10 text-indigo-400">
                                             <i class="fas fa-gamepad text-2xl"></i>
